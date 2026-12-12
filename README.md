@@ -225,13 +225,13 @@ git push -u origin main
 
 ### Domena
 
-Domena **www.hubertfratczak.pl** jest już podpięta w Vercelu, z przekierowaniem
-z wersji bez `www` na wersję z `www`. Dlatego `NEXT_PUBLIC_SITE_URL` musi być ustawiony
-na `https://www.hubertfratczak.pl` — adres kanoniczny, sitemapa i tagi Open Graph mają
-wskazywać dokładnie ten adres, na którym użytkownik faktycznie ląduje. Gdyby stała tam
-wersja bez `www`, Google widziałby dwa warianty tej samej strony.
-
-Zmiana domeny w przyszłości = podmiana tej jednej zmiennej + redeploy. Nic w kodzie.
+**Od 2026-11-09 strona to `https://webuko.pl` (bez www) i stoi na Cloudflare, nie na Vercelu.**
+Statyczny eksport (`output: "export"` w `next.config.ts`) → folder `out/` → Worker `webuko`
+(`wrangler.jsonc`). Wdrożenie: `npm run build && npx wrangler deploy`. Zmienne `NEXT_PUBLIC_*`
+są wkompilowane w build z lokalnego `.env` (`NEXT_PUBLIC_SITE_URL=https://webuko.pl`).
+DNS domeny jest w Cloudflare (serwery nazw z OVH), `www.webuko.pl` przekierowuje na wersję bez www.
+`hubertfratczak.pl` i `www.hubertfratczak.pl` przekierowują (308) na `webuko.pl` w Vercelu
+(tam zostaje DNS tej domeny, bo ma subdomeny podglądów klientów).
 
 ---
 

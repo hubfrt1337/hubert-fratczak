@@ -1,0 +1,15 @@
+{
+  // Webuko.pl: statyczny eksport Next.js (npm run build -> out/) serwowany z Cloudflare Workers (pliki statyczne).
+  // Wdrożenie: npm run build && npx wrangler deploy
+  "name": "webuko",
+  "compatibility_date": "2026-11-01",
+  "routes": [
+    { "pattern": "webuko.pl", "custom_domain": true },
+    { "pattern": "www.webuko.pl", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}

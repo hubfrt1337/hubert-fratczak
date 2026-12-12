@@ -503,6 +503,160 @@ export const uslugi: Usluga[] = [
     ],
     ctaTitle: "Bezpłatna wycena hostingu",
   },
+  {
+    slug: "strony-internetowe-dla-salonow-kosmetycznych",
+    metaTitle: "Strony internetowe dla salonów kosmetycznych z rezerwacją i SMS",
+    metaDescription:
+      "Strona salonu kosmetycznego z rezerwacją online i automatem SMS. 49 zł pierwszy miesiąc, potem 149 zł miesięcznie, 250 SMS w cenie. Bez prowizji od wizyt.",
+    hero: {
+      title: "Strony internetowe dla salonów kosmetycznych",
+      subtitle: POZNAN,
+      gruby: "Strona, rezerwacje i SMS-y",
+      lekki: "w jednym abonamencie od 49 zł",
+    },
+    intro: {
+      lekki: "Dla salonów kosmetycznych",
+      gruby: "strona, która sama przyjmuje rezerwacje",
+      paragraphs: [
+        "Klientka szuka w Google salonu kosmetycznego, wchodzi na stronę, widzi zabiegi i ceny, a potem od razu wybiera wolny termin. Bez dzwonienia i bez pisania na Instagramie. Resztę robi automat SMS: potwierdza wizytę, przypomina o niej dzień wcześniej i prosi o opinię w Google.",
+        "Całość to jeden abonament. Dostajesz stronę salonu, własny panel rezerwacyjny z kalendarzem i bazą klientek oraz 250 SMS w cenie. Pierwszy miesiąc kosztuje 49 zł, potem 149 zł miesięcznie. Nie pobieramy prowizji od wizyt.",
+      ],
+      bullets: ["Strona salonu z cennikiem i galerią prac", "Panel rezerwacyjny z kalendarzem", "Automat SMS: potwierdzenie, przypomnienie, opinia", "49 zł pierwszy miesiąc, potem 149 zł"],
+      image: "/portfolio/projekt-4.png",
+      imageAlt: "Strona salonu z systemem rezerwacji online wykonana przez Webuko",
+    },
+    tresc1: [
+      {
+        title: "Co salon kosmetyczny dostaje w abonamencie",
+        bullets: [
+          "stronę salonu: zabiegi, cennik, galeria prac, mapa, godziny i opinie",
+          "rezerwację online na stronie, w kolorach salonu",
+          "panel rezerwacyjny z kalendarzem i bazą klientek",
+          "automat SMS z potwierdzeniami, przypomnieniami i prośbą o opinię",
+          "250 SMS w cenie",
+          "hosting, certyfikat SSL i kopie zapasowe",
+          "aktualizacje i poprawki błędów",
+          "brak prowizji od wizyt",
+        ],
+      },
+      {
+        title: "Panel rezerwacyjny: cały salon w jednym miejscu",
+        paragraphs: [
+          "Panel działa na telefonie i na komputerze. Rano otwierasz kalendarz dnia i widzisz, kto przychodzi, na jaki zabieg i do którego pracownika. Wizyty umówione przez telefon albo Instagram dodajesz ręcznie w kilka sekund.",
+        ],
+        bullets: [
+          "kalendarz dnia, tygodnia i miesiąca",
+          "rezerwacja online tylko z wolnych terminów",
+          "zabiegi z ceną i czasem trwania osobno dla każdego pracownika",
+          "grafik pracy i czas wolny, na przykład urlop albo lekarz",
+          "baza klientek z historią wizyt",
+          "synchronizacja z Kalendarzem Google, żeby wizyty były też w telefonie",
+          "odwołanie wizyty z linku w wiadomości, bez logowania",
+          "cennik na stronie pobierany z panelu, więc zawsze aktualny",
+        ],
+      },
+      {
+        title: "Automat SMS, który pracuje za recepcję",
+        paragraphs: [
+          "System wysyła wiadomości sam, bez Twojego udziału. Treść każdej z nich zmienisz w panelu, a dane takie jak imię, data, godzina, zabieg i adres salonu wstawiają się same.",
+        ],
+        ordered: [
+          "Potwierdzenie: SMS wychodzi zaraz po rezerwacji online.",
+          "Przypomnienie: SMS wychodzi dzień przed wizytą, wieczorem.",
+          "Prośba o opinię: SMS wychodzi kilka godzin po wizycie, z linkiem do Twojej wizytówki w Google.",
+        ],
+      },
+      {
+        title: "Własne SMS-y do klientek",
+        paragraphs: [
+          "Poza automatem możesz wysłać własną wiadomość do wybranych klientek z bazy, na przykład o wolnych terminach w tym tygodniu. Klientki zostają w Twojej bazie, a nie na cudzej platformie.",
+        ],
+      },
+    ],
+    etapyTitle: "Jak przebiega start: etapy",
+    etapy: [
+      { title: "Rozmowa", text: "Poznajemy salon: zabiegi, ceny, pracowników i grafik." },
+      { title: "Strona i panel", text: "Przygotowujemy stronę w kolorach salonu i ustawiamy w panelu zabiegi, czas, ceny i grafik." },
+      { title: "SMS-y", text: "Ustawiamy treść wiadomości i podpinamy link do opinii w Google." },
+      { title: "Testy", text: "Sprawdzamy rezerwację na telefonie, zanim zobaczą ją klientki." },
+      { title: "Start i szkolenie", text: "Uruchamiamy rezerwacje i pokazujemy obsługę panelu." },
+    ],
+    tresc2: [
+      {
+        title: "Cena: 49 zł pierwszy miesiąc, potem 149 zł",
+        paragraphs: [
+          "Pierwszy miesiąc kosztuje 49 zł. Od drugiego miesiąca abonament wynosi 149 zł miesięcznie. W cenie jest strona, panel rezerwacyjny, automat SMS i 250 SMS.",
+          "Jedna wizyta to zwykle trzy wiadomości: potwierdzenie, przypomnienie i prośba o opinię. Dlatego 250 SMS starcza na około 80 wizyt w miesiącu. Nie doliczamy VAT, więc to kwoty końcowe.",
+        ],
+        bullets: [
+          "49 zł za pierwszy miesiąc",
+          "149 zł miesięcznie od drugiego miesiąca",
+          "250 SMS w cenie",
+          "brak prowizji od wizyt",
+          "poza abonamentem tylko domena, zawsze na Twoje dane",
+        ],
+      },
+      {
+        title: "Dla kogo jest ta oferta",
+        bullets: [
+          "gabinety kosmetyczne i kosmetologii",
+          "salony stylizacji rzęs i brwi",
+          "salony paznokci",
+          "gabinety makijażu permanentnego",
+          "salony z jednym pracownikiem i z kilkoma",
+        ],
+      },
+      {
+        title: "A co z Booksy?",
+        paragraphs: [
+          "Własny panel nie pobiera prowizji od wizyt, a dane klientek zostają u Ciebie. Nie musisz od razu rezygnować z Booksy. Możesz zacząć od klientek, które umawiają się przez telefon i Instagram, a Booksy zostawić tak długo, jak chcesz.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        question: "Ile kosztuje strona z rezerwacjami i SMS-ami?",
+        answer:
+          "Pierwszy miesiąc kosztuje 49 zł, od drugiego miesiąca 149 zł miesięcznie. W cenie jest strona salonu, panel rezerwacyjny, automat SMS, 250 SMS, hosting, certyfikat SSL i kopie zapasowe. Nie doliczamy VAT, więc to kwoty końcowe.",
+      },
+      {
+        question: "Czy 149 zł to wszystko, co płacę?",
+        answer:
+          "Poza abonamentem płacisz tylko za domenę, czyli adres strony. Rejestrujemy ją na Twoje dane, więc zawsze jest Twoja. Nie pobieramy prowizji od wizyt.",
+      },
+      {
+        question: "Jakie SMS-y wysyła system?",
+        answer:
+          "Trzy rodzaje: potwierdzenie zaraz po rezerwacji online, przypomnienie wieczorem dzień przed wizytą i prośbę o opinię w Google kilka godzin po wizycie. Każdą możesz włączyć lub wyłączyć w panelu. Możesz też wysłać własny SMS do wybranych klientek.",
+      },
+      {
+        question: "Czy mogę zmienić treść SMS-ów?",
+        answer:
+          "Tak. Treść każdej wiadomości zmienisz w panelu. Dane wizyty, takie jak imię, data, godzina i zabieg, system wstawia sam. Polskie znaki są w SMS-ach zamieniane na zwykłe, żeby wiadomość była krótsza.",
+      },
+      {
+        question: "Czy 250 SMS wystarczy?",
+        answer:
+          "Jedna wizyta to zwykle trzy wiadomości, więc 250 SMS starcza na około 80 wizyt w miesiącu. Przypomnienia możesz wyłączyć, jeśli wolisz oszczędzać wiadomości.",
+      },
+      {
+        question: "Czy klientka musi zakładać konto?",
+        answer:
+          "Nie. Wybiera zabieg, pracownika i wolny termin, podaje imię i dane kontaktowe, a wizytę może odwołać z linku w wiadomości.",
+      },
+      {
+        question: "Czy mogę zrezygnować z abonamentu?",
+        answer:
+          "Tak, w każdej chwili, wysyłając e-mail. Bez kar. Rezygnacja działa z końcem opłaconego miesiąca. Domena zostaje Twoja.",
+      },
+      {
+        question: "Czy wizyty będą w moim telefonie?",
+        answer:
+          "Tak. Panel działa w przeglądarce telefonu, a synchronizacja z Kalendarzem Google pokazuje wizyty także w kalendarzu na telefonie.",
+      },
+    ],
+    ctaTitle: "Zapytaj o stronę z rezerwacjami i SMS-ami",
+  },
 ];
 
 export function getUsluga(slug: string) {

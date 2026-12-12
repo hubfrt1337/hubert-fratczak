@@ -7,8 +7,8 @@ export const site = {
   role: "Tworzenie stron internetowych",
   /** Hasło pod logo i w stopce. */
   tagline: "Strony internetowe dla firm",
-  /** Adres kanoniczny — z www, bo Vercel przekierowuje bezhostową wersję na www. */
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.hubertfratczak.pl",
+  /** Adres kanoniczny — bez www (www przekierowuje na tę wersję w Cloudflare). */
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://webuko.pl",
 
   email: "kontakt@hubertfratczak.pl",
   /**
@@ -37,6 +37,7 @@ export const offerMenu = [
   { label: "Strony internetowe z panelem (CMS)", href: "/strony-internetowe-z-cms" },
   { label: "Sklepy internetowe", href: "/sklepy-internetowe" },
   { label: "Systemy rezerwacji online", href: "/systemy-rezerwacji-online" },
+  { label: "Strony dla salonów kosmetycznych", href: "/strony-internetowe-dla-salonow-kosmetycznych" },
   { label: "Pozycjonowanie stron www", href: "/pozycjonowanie-stron-www" },
   { label: "Pozycjonowanie lokalne", href: "/pozycjonowanie-lokalne" },
   { label: "Reklamy Google Ads", href: "/reklamy-google-ads" },

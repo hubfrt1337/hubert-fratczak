@@ -74,7 +74,7 @@ const textLayer = Buffer.from(
              letter-spacing="0.5">Wizytówki · Sklepy · Rezerwacje online</text>
 
        <text x="72" y="556" font-size="24" font-weight="700" fill="${ACCENT}"
-             letter-spacing="0.5">www.hubertfratczak.pl</text>
+             letter-spacing="0.5">webuko.pl</text>
      </g>
    </svg>`,
 );
